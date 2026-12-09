@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vietnamese Lunar Calendar colors for Light, Dark, and Pure Black themes -->
+    <color name="lunar_text_normal">#FF666666</color>
+    <color name="lunar_text_normal_dark">#FFB0B0B0</color>
+    <color name="lunar_text_normal_black">#FFA8A8A8</color>
+
+    <color name="lunar_text_other_month">#88777777</color>
+    <color name="lunar_text_other_month_dark">#77999999</color>
+    <color name="lunar_text_other_month_black">#66999999</color>
+
+    <!-- Soft crimson in Light mode, warm coral-rose in Dark/Black mode for Mùng 1, Rằm & Holidays -->
+    <color name="lunar_text_special">#FFC62828</color>
+    <color name="lunar_text_special_dark">#FFFF8A80</color>
+    <color name="lunar_text_special_black">#FFFF8A80</color>
+</resources>

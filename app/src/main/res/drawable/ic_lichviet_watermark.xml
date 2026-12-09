@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="112dp"
+    android:viewportWidth="112"
+    android:viewportHeight="112">
+    <!-- Subtle traditional Vietnamese crescent moon & cloud rings watermark -->
+    <path
+        android:fillColor="#18D8A878"
+        android:pathData="M62,16c-22.09,0 -40,17.91 -40,40s17.91,40 40,40c11.4,0 21.68,-4.78 28.95,-12.44c-4.25,1.58 -8.85,2.44 -13.65,2.44c-21.54,0 -39,-17.46 -39,-39c0,-13.43 6.79,-25.27 17.13,-32.27C57.58,15.56 59.76,16 62,16z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#1AD8A878"
+        android:strokeWidth="1.2"
+        android:pathData="M56,12a44,44 0 1,0 0,88a44,44 0 1,0 0,-88z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#14D9685B"
+        android:strokeWidth="1.2"
+        android:pathData="M56,24a32,32 0 1,0 0,64a32,32 0 1,0 0,-64z" />
+    <path
+        android:fillColor="#22D8A878"
+        android:pathData="M78,34l2.2,4.8l5.2,0.5l-3.9,3.5l1.1,5.1L78,45.2l-4.6,2.7l1.1,-5.1l-3.9,-3.5l5.2,-0.5z" />
+</vector>

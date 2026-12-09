@@ -1,0 +1,6 @@
+{
+  "name": "Etar Calendar",
+  "description": "Etar Calendar with Vietnamese Lunar Calendar (Âm lịch Việt Nam) support across app views and widgets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
